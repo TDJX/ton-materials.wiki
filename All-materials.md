@@ -7,3 +7,6 @@ https://vc.ru/crypto/415252-ot-nulya-do-geroya-v-ekosisteme-ton-cmart-kontrakty-
 https://github.com/romanovichim/TonFunClessons_ru
 
 https://society.ton.org/ton-hello-world-step-by-step-guide-for-writing-your-first-smart-contract-in-func
+
+Для понимания https://habr.com/ru/post/673480/
+
